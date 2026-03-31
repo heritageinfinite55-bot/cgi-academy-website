@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGI Animation Academy - Learn Computer-Generated Imagery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                <span>CGI Academy</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#modules">Modules</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Master CGI Animation</h1>
+            <p>Learn Computer-Generated Imagery from scratch - Create stunning 3D animations and visual effects</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('modules')">Start Learning</button>
+                <button class="btn-secondary" onclick="scrollToSection('projects')">View Projects</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="rotating-cube">
+                <div class="cube-face front">3D</div>
+                <div class="cube-face back">CGI</div>
+                <div class="cube-face right">ART</div>
+                <div class="cube-face left">VFX</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress Tracker -->
+    <section class="progress-tracker">
+        <div class="container">
+            <h3>Your Learning Progress</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+            </div>
+            <div class="progress-stats">
+                <span id="completedModules">0</span> / <span id="totalModules">8</span> Modules Completed
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Modules -->
+    <section id="modules" class="modules">
+        <div class="container">
+            <h2>Learning Modules</h2>
+            <div class="module-grid">
+                <!-- Module 1 -->
+                <div class="module-card" data-module="1">
+                    <div class="module-header">
+                        <div class="module-number">01</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>CGI Fundamentals</h3>
+                    <p>Understanding Computer-Generated Imagery basics and core concepts</p>
+                    <ul class="module-topics">
+                        <li>What is CGI?</li>
+                        <li>Core Concepts</li>
+                        <li>Industry Applications</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(1)">Start Module</button>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="module-card" data-module="2">
+                    <div class="module-header">
+                        <div class="module-number">02</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>Setting Up Your Workspace</h3>
+                    <p>Install and configure Blender and other essential CGI software</p>
+                    <ul class="module-topics">
+                        <li>Blender Installation</li>
+                        <li>Hardware Requirements</li>
+                        <li>Interface Tour</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(2)">Start Module</button>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="module-card" data-module="3">
+                    <div class="module-header">
+                        <div class="module-number">03</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>First 3D Project</h3>
+                    <p>Create your first animated cube and learn basic Blender operations</p>
+                    <ul class="module-topics">
+                        <li>Basic Modeling</li>
+                        <li>Simple Animation</li>
+                        <li>Rendering Basics</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(3)">Start Module</button>
+                </div>
+
+                <!-- Module 4 -->
+                <div class="module-card" data-module="4">
+                    <div class="module-header">
+                        <div class="module-number">04</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>Modeling Fundamentals</h3>
+                    <p>Master mesh editing, geometry, and complex shape creation</p>
+                    <ul class="module-topics">
+                        <li>Vertices, Edges, Faces</li>
+                        <li>Mesh Editing Tools</li>
+                        <li>Complex Modeling</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(4)">Start Module</button>
+                </div>
+
+                <!-- Module 5 -->
+                <div class="module-card" data-module="5">
+                    <div class="module-header">
+                        <div class="module-number">05</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>Animation Principles</h3>
+                    <p>Learn keyframe animation, timing, and character movement</p>
+                    <ul class="module-topics">
+                        <li>Keyframe Animation</li>
+                        <li>Timing & Spacing</li>
+                        <li>Basic Rigging</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(5)">Start Module</button>
+                </div>
+
+                <!-- Module 6 -->
+                <div class="module-card" data-module="6">
+                    <div class="module-header">
+                        <div class="module-number">06</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>Materials & Textures</h3>
+                    <p>Add realistic surfaces, colors, and materials to your 3D objects</p>
+                    <ul class="module-topics">
+                        <li>UV Mapping</li>
+                        <li>Material Nodes</li>
+                        <li>Texture Painting</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(6)">Start Module</button>
+                </div>
+
+                <!-- Module 7 -->
+                <div class="module-card" data-module="7">
+                    <div class="module-header">
+                        <div class="module-number">07</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>Lighting & Rendering</h3>
+                    <p>Master lighting techniques and render stunning final images</p>
+                    <ul class="module-topics">
+                        <li>Light Types</li>
+                        <li>Shadow Setup</li>
+                        <li>Render Settings</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(7)">Start Module</button>
+                </div>
+
+                <!-- Module 8 -->
+                <div class="module-card" data-module="8">
+                    <div class="module-header">
+                        <div class="module-number">08</div>
+                        <div class="module-status">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3>First CGI Movie</h3>
+                    <p>Combine all skills to create your complete CGI animated short</p>
+                    <ul class="module-topics">
+                        <li>Story Development</li>
+                        <li>Scene Assembly</li>
+                        <li>Final Rendering</li>
+                    </ul>
+                    <button class="btn-module" onclick="openModule(8)">Start Module</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Projects -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Practice Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-basketball-ball"></i>
+                    </div>
+                    <h3>Bouncing Ball</h3>
+                    <p>Master basic animation principles with this classic exercise</p>
+                    <div class="difficulty">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn-project" onclick="openProject('bouncing-ball')">Start Project</button>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>Rotating Logo</h3>
+                    <p>Create animated 3D text and logos with lighting effects</p>
+                    <div class="difficulty">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn-project" onclick="openProject('rotating-logo')">Start Project</button>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Simple Scene</h3>
+                    <p>Build a complete 3D environment with camera animation</p>
+                    <div class="difficulty">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn-project" onclick="openProject('simple-scene')">Start Project</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <h2>Learning Resources</h2>
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Tutorials</h3>
+                    <p>Curated YouTube channels and video lessons</p>
+                    <button class="btn-resource" onclick="openResource('videos')">View Videos</button>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Documentation</h3>
+                    <p>Official Blender docs and comprehensive guides</p>
+                    <button class="btn-resource" onclick="openResource('docs')">Read Docs</button>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community</h3>
+                    <p>Join forums and Discord servers for help</p>
+                    <button class="btn-resource" onclick="openResource('community')">Join Community</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Module Content -->
+    <div id="moduleModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="moduleContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CGI Academy</h4>
+                    <p>Master Computer-Generated Imagery from scratch</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#modules">Modules</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CGI Academy. Built for learning CGI animation.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
